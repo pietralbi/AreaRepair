@@ -1,0 +1,5 @@
+- 1.0.7: Updated for Valheim 1.0.32. Fixed repair notifications for the new message signature. Area repairs now check the calculated stamina cost and required Eitr before each piece.
+- 1.0.5: updated for 0.221.10
+- 1.0.4: compiled against latest assembly, updated location list
+- 1.0.3: serversync and compiled against latest assembly
+- 1.0.2: Updated for bog witch

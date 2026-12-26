@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -23,7 +23,7 @@ public class AreaRepairPlugin : BaseUnityPlugin
 {
 
     internal const string ModName = "AreaRepair";
-    internal const string ModVersion = "1.0.6";
+    internal const string ModVersion = "1.0.7";
     internal const string Author = "aruberuto";
     private const string ModGUID = Author + "." + ModName;
     private static string ConfigFileName = $"{ModGUID}.cfg";
